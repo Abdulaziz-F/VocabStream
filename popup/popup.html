@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>VocabStream</title>
+
+  <link
+    rel="stylesheet"
+    href="popup.css"
+  >
+</head>
+
+<body>
+  <main class="app">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon">V</div>
+
+        <div>
+          <h1>VocabStream</h1>
+          <p>My Vocabulary</p>
+        </div>
+      </div>
+
+      <div
+        id="word-count"
+        class="word-count"
+      >
+        Loading...
+      </div>
+    </header>
+
+    <section class="search-section">
+      <input
+        id="search-input"
+        type="search"
+        placeholder="Search saved words..."
+        autocomplete="off"
+      >
+    </section>
+
+    <div
+      id="status-message"
+      class="status-message"
+    >
+      Loading your vocabulary...
+    </div>
+
+    <section
+      id="vocabulary-list"
+      class="vocabulary-list"
+    ></section>
+  </main>
+
+  <script src="../services/api.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

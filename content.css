@@ -1,0 +1,99 @@
+.vocabstream-processed-segment {
+  direction: ltr !important;
+  unicode-bidi: plaintext;
+}
+
+.vocabstream-word {
+  display: inline;
+  border-radius: 4px;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+
+/* الكلمات المحفوظة */
+.vocabstream-saved-word {
+  color: #7ee787 !important;
+  font-weight: bold;
+  background-color: rgba(126, 231, 135, 0.18);
+  border-radius: 4px;
+  padding: 0 2px;
+}
+
+.vocabstream-word:hover {
+  background-color: #4caf50;
+  color: white;
+}
+
+#vocabstream-tooltip {
+  position: fixed;
+  transform: translateX(-50%);
+
+  width: min(340px, 85vw);
+  padding: 18px;
+
+  background: #17191d;
+  color: white;
+
+  border: 2px solid #4caf50;
+  border-radius: 12px;
+
+  direction: rtl;
+  text-align: right;
+
+  font-family: Arial, sans-serif;
+  z-index: 2147483647;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55);
+}
+
+#vocabstream-tooltip[hidden] {
+  display: none;
+}
+
+#vocabstream-tooltip-close {
+  position: absolute;
+  top: 5px;
+  left: 8px;
+
+  background: transparent;
+  color: #b8b8b8;
+
+  border: none;
+
+  font-size: 25px;
+  cursor: pointer;
+}
+
+#vocabstream-tooltip-word {
+  margin-bottom: 10px;
+
+  direction: ltr;
+  text-align: left;
+
+  color: #7ee787;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+#vocabstream-tooltip-sentence {
+  margin-bottom: 14px;
+
+  direction: ltr;
+  text-align: left;
+
+  color: #eeeeee;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+#vocabstream-tooltip-status {
+  padding-top: 12px;
+
+  border-top: 1px solid #444;
+
+  color: #bdbdbd;
+  font-size: 13px;
+}

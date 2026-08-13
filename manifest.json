@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "VocabStream",
+  "version": "1.0.0",
+  "description": "Learn English vocabulary while watching YouTube videos.",
+"action": {
+  "default_title": "My Vocabulary",
+  "default_popup": "popup/popup.html"
+},
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "providers/youtube.js",
+        "core/subtitleProcessor.js",
+        "services/api.js",
+        "ui/tooltip.js",
+        "ui/interactiveSubtitle.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ]
+    }
+  ]
+}
